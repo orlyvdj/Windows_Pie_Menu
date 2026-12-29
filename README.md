@@ -50,3 +50,7 @@ cargo test --release --locked
 ```
 
 The executable is built at `target/release/windows-pie.exe`. With Windows Pie closed, run `cargo run --release -- --smoke` to check shortcut registration, window composition, and window interactions.
+
+## License
+
+Windows Pie Menu is free and open source under the [GNU General Public License version 3](LICENSE) (GPL-3.0-only).
